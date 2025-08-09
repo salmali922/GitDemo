@@ -2,4 +2,4 @@
 *.log
 
 # Ignore log folder
-log/
+log/*.orig
